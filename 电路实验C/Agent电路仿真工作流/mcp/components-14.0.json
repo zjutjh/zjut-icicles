@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "multisim_version": "14.0",
+  "components": [
+    {
+      "logical_family": "resistor",
+      "native_name": "R",
+      "model_source": "local-template-pack",
+      "pin_signature": ["1", "2"],
+      "supported_versions": ["14.0"],
+      "template": "r_element.xml",
+      "verified": true,
+      "evidence": "2026-11-10: native RC/RL schematics generated from the 14.0 local pack; Multisim 14.0 EnumComponents returned R1; RC OP/AC pipeline passed"
+    },
+    {
+      "logical_family": "capacitor",
+      "native_name": "C",
+      "model_source": "local-template-pack",
+      "pin_signature": ["1", "2"],
+      "supported_versions": ["14.0"],
+      "template": "c_element.xml",
+      "verified": true,
+      "evidence": "2026-11-10: native RC schematic generated from the 14.0 local pack; Multisim 14.0 EnumComponents returned C1; RC OP/AC pipeline passed"
+    },
+    {
+      "logical_family": "inductor",
+      "native_name": "L",
+      "model_source": "local-template-pack",
+      "pin_signature": ["1", "2"],
+      "supported_versions": ["14.0"],
+      "template": "l_element.xml",
+      "verified": true,
+      "evidence": "2026-11-10: native RL schematic generated from the 14.0 local pack; Multisim 14.0 EnumComponents returned L1; RLC transient values matched theory"
+    },
+    {
+      "logical_family": "voltage-source",
+      "native_name": "V",
+      "model_source": "local-template-pack",
+      "pin_signature": ["-", "+"],
+      "supported_versions": ["14.0"],
+      "template": "v_element.xml",
+      "verified": true,
+      "evidence": "2026-11-10: native RC/RL schematics generated from the 14.0 local pack; Multisim 14.0 EnumComponents returned V1; OP/AC and transient regressions passed"
+    },
+    {
+      "logical_family": "ideal-opamp5",
+      "native_name": "OPAMP5",
+      "model_source": "generated-ideal-vcvs",
+      "pin_signature": ["in+", "in-", "v+", "v-", "out"],
+      "supported_versions": ["14.0"],
+      "template": "opamp5_element.xml",
+      "verified": true,
+      "evidence": "2026-11-10: native non-inverting OPAMP5 schematic generated from the 14.0 local pack; Multisim 14.0 EnumComponents returned XU1 with V(OutProbe)/I(OutProbe) outputs"
+    }
+  ]
+}
