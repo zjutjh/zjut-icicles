@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "component_count": 6,
+  "wire_count": 12,
+  "different_net_crossings": 3,
+  "crossings_per_wire": 0.25,
+  "crossings_limit_per_wire": 2.0,
+  "findings": []
+}

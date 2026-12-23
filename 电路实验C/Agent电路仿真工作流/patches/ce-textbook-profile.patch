@@ -1,0 +1,72 @@
+--- a/multisim_mcp/schematic_builder.py
++++ b/multisim_mcp/schematic_builder.py
+@@ -2962,6 +2962,46 @@
+             "vertical": {"RBIAS1", "RBIAS2", "RC", "RE", "RLOAD"}}
+ 
+ 
++def _ce_amp_1_2_1_profile(specs: list[ComponentSpec]) -> dict[str, Any] | None:
++    """Textbook layout for the Fig. 1.2.1 common-emitter amplifier.
++
++    The reference figure uses a vertical bias column (Rw+Rb, Rb2), a vertical
++    collector load, a vertical emitter network (Re1, Re2, Ce) and horizontal
++    coupling capacitors C1/C2.  Matching the exact refdes/net names keeps this
++    profile opt-in: any other circuit falls back to the generic layout.
++    """
++    expected = {
++        "VCC": ("V", ["vcc", "0"]),
++        "VS": ("V", ["sig", "0"]),
++        "RS": ("R", ["sig", "in"]),
++        "C1": ("C", ["in", "b"]),
++        "RW": ("R", ["vcc", "nw"]),
++        "RB": ("R", ["nw", "b"]),
++        "RB2": ("R", ["b", "0"]),
++        "RC": ("R", ["vcc", "c"]),
++        "Q1": ("QNPN", ["c", "b", "e"]),
++        "RE1": ("R", ["e", "e1"]),
++        "RE2": ("R", ["e1", "0"]),
++        "CE": ("C", ["e1", "0"]),
++        "C2": ("C", ["c", "out"]),
++        "RL": ("R", ["out", "0"]),
++    }
++    parts = {s.refdes: (s.kind, s.nodes) for s in specs if s.kind != "GND"}
++    if parts != expected:
++        return None
++    return {
++        "positions": {
++            "VCC": (600, 63), "VS": (60, 360), "RS": (150, 270),
++            "C1": (300, 270), "RW": (450, 108), "RB": (450, 270),
++            "RB2": (450, 450), "RC": (750, 108), "Q1": (600, 270),
++            "RE1": (600, 450), "RE2": (600, 600), "CE": (750, 600),
++            "C2": (825, 207), "RL": (950, 450), "0": (600, 720),
++        },
++        "vertical": {"RW", "RB", "RB2", "RC", "RE1", "RE2", "RL"},
++        "vertical_c": {"CE"},
++    }
++
++
+ # ---------------------------------------------------------------------------
+ # v7 photo-driven profiles (照原图重建：流水灯 + 呼吸灯)
+ # ---------------------------------------------------------------------------
+@@ -3995,7 +4035,7 @@
+     }
+     simple_profile = _simple_analog_profile(specs)
+     opamp_profile = _opamp_profile(specs)
+-    ce_profile = _common_emitter_profile(specs)
++    ce_profile = _common_emitter_profile(specs) or _ce_amp_1_2_1_profile(specs)
+     rectifier_profile = _rectifier_profile(specs)
+     digital_profile = None
+     if not any((simple_profile, opamp_profile, ce_profile, rectifier_profile)):
+@@ -4184,7 +4224,12 @@
+             for key, value in {"M00":"0", "M01":"1", "M10":"-1", "M11":"0"}.items():
+                 sym.set("Transformer-" + key, value)
+         if ce_profile and spec.kind == "C":
+-            for key, value in {"M00":"-1", "M01":"0", "M10":"0", "M11":"-1"}.items():
++            c_rotation = (
++                {"M00":"0", "M01":"1", "M10":"-1", "M11":"0"}
++                if spec.refdes in ce_profile.get("vertical_c", ())
++                else {"M00":"-1", "M01":"0", "M10":"0", "M11":"-1"}
++            )
++            for key, value in c_rotation.items():
+                 sym.set("Transformer-" + key, value)
+         if rectifier_profile and spec.kind in {'D','C','R'}:
+             rotation = {'M00':'-1','M01':'0','M10':'0','M11':'-1'} if spec.kind == 'D' else {'M00':'0','M01':'-1','M10':'1','M11':'0'} if spec.kind == 'C' else {'M00':'0','M01':'1','M10':'-1','M11':'0'}

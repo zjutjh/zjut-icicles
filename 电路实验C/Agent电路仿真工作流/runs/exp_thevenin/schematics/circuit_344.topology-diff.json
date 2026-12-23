@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "expected_component_count": 2,
+  "expected_net_count": 1,
+  "missing_components": [],
+  "missing_nets": [],
+  "extra_components": [],
+  "extra_nets": [],
+  "accepted_net_aliases": {},
+  "evidence": "Multisim ReportNetlist text presence; internal vendor nodes are not treated as extras",
+  "dangling_source_nets": [
+    "na",
+    "nb"
+  ],
+  "dangling_nets_policy": "singleton source nets are informational; connected nets remain strict",
+  "native_model_port_inventory": {
+    "state": "verified",
+    "component_count": 2,
+    "source_xml_sha256": "ee18da33d4180309ceffe1c70b4138d27d161960cab793282527dcbc974922e1"
+  },
+  "pin_connections": {
+    "schema_version": 1,
+    "status": "pass",
+    "checked_components": 2,
+    "unverified_components": [],
+    "mismatches": [],
+    "model_port_evidence": [
+      {
+        "refdes": "Vth",
+        "declared_ports": [
+          "1",
+          "2"
+        ],
+        "observed_named_ports": [],
+        "state": "not_observed",
+        "unknown_ports": [],
+        "mapping": "port identity only; named port to source-net mapping remains unverified"
+      },
+      {
+        "refdes": "Req",
+        "declared_ports": [
+          "1",
+          "2"
+        ],
+        "observed_named_ports": [],
+        "state": "not_observed",
+        "unknown_ports": [],
+        "mapping": "port identity only; named port to source-net mapping remains unverified"
+      }
+    ],
+    "named_pin_connections": [],
+    "named_pin_counts": {
+      "pass": 0,
+      "fail": 0,
+      "unverified": 0
+    },
+    "evidence": "numeric pin rows from the Multisim ReportNetlist connection table; named signal rows checked with explicit source terminal semantics and CiPort inventory; implicit power and missing rows remain unverified"
+  }
+}

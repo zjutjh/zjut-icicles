@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "expected_component_count": 7,
+  "expected_net_count": 4,
+  "missing_components": [],
+  "missing_nets": [],
+  "extra_components": [],
+  "extra_nets": [],
+  "accepted_net_aliases": {},
+  "evidence": "Multisim ReportNetlist text presence; internal vendor nodes are not treated as extras",
+  "dangling_source_nets": [],
+  "dangling_nets_policy": "singleton source nets are informational; connected nets remain strict",
+  "native_model_port_inventory": {
+    "state": "verified",
+    "component_count": 7,
+    "source_xml_sha256": "64db3f598c39f871ce20240a430079b03186a26ee515ec68a6d0f41604f365a4"
+  },
+  "pin_connections": {
+    "schema_version": 1,
+    "status": "pass",
+    "checked_components": 7,
+    "unverified_components": [],
+    "mismatches": [],
+    "model_port_evidence": [
+      {
+        "refdes": "R4",
+        "declared_ports": [
+          "1",
+          "2"
+        ],
+        "observed_named_ports": [],
+        "state": "not_observed",
+        "unknown_ports": [],
+        "mapping": "port identity only; named port to source-net mapping remains unverified"
+      },
+      {
+        "refdes": "Vus",
+        "declared_ports": [
+          "1",
+          "2"
+        ],
+        "observed_named_ports": [],
+        "state": "not_observed",
+        "unknown_ports": [],
+        "mapping": "port identity only; named port to source-net mapping remains unverified"
+      },
+      {
+        "refdes": "R1",
+        "declared_ports": [
+          "1",
+          "2"
+        ],
+        "observed_named_ports": [],
+        "state": "not_observed",
+        "unknown_ports": [],
+        "mapping": "port identity only; named port to source-net mapping remains unverified"
+      },
+      {
+        "refdes": "R2",
+        "declared_ports": [
+          "1",
+          "2"
+        ],
+        "observed_named_ports": [],
+        "state": "not_observed",
+        "unknown_ports": [],
+        "mapping": "port identity only; named port to source-net mapping remains unverified"
+      },
+      {
+        "refdes": "Is",
+        "declared_ports": [
+          "2",
+          "1"
+        ],
+        "observed_named_ports": [],
+        "state": "not_observed",
+        "unknown_ports": [],
+        "mapping": "port identity only; named port to source-net mapping remains unverified"
+      },
+      {
+        "refdes": "R3",
+        "declared_ports": [
+          "1",
+          "2"
+        ],
+        "observed_named_ports": [],
+        "state": "not_observed",
+        "unknown_ports": [],
+        "mapping": "port identity only; named port to source-net mapping remains unverified"
+      },
+      {
+        "refdes": "R5",
+        "declared_ports": [
+          "1",
+          "2"
+        ],
+        "observed_named_ports": [],
+        "state": "not_observed",
+        "unknown_ports": [],
+        "mapping": "port identity only; named port to source-net mapping remains unverified"
+      }
+    ],
+    "named_pin_connections": [],
+    "named_pin_counts": {
+      "pass": 0,
+      "fail": 0,
+      "unverified": 0
+    },
+    "evidence": "numeric pin rows from the Multisim ReportNetlist connection table; named signal rows checked with explicit source terminal semantics and CiPort inventory; implicit power and missing rows remain unverified"
+  }
+}

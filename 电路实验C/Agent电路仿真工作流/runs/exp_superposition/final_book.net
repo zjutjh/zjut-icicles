@@ -1,0 +1,20 @@
+Netlist Report (From Document: circuit_book)   (Printed Date: 2026_uc15e7411_uc1670810_uc165e5, 17:09:18)
+----------------------------------------------------------
+Net             Sheet        Component          Pin       
+----------------------------------------------------------
+0               circuit_book Ground             1         
+0               circuit_book R4                 2         
+0               circuit_book V1                 2         
+a1              circuit_book R1                 1         
+a1              circuit_book V1                 1         
+a2              circuit_book R2                 2         
+a2              circuit_book V2                 1         
+b2              circuit_book V2                 2         
+b2              circuit_book R5                 2         
+c               circuit_book R1                 2         
+c               circuit_book R3                 1         
+c               circuit_book R2                 1         
+d               circuit_book R3                 2         
+d               circuit_book R4                 1         
+d               circuit_book R5                 1         
+----------------------------------------------------------
