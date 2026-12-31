@@ -1,0 +1,14 @@
+Netlist Report (From Document: circuit_379)   (Printed Date: 2026_uc15e7412_uc1670822_uc165e5, 19:57:33)
+----------------------------------------------------------
+Net             Sheet        Component          Pin       
+----------------------------------------------------------
+0               circuit_379  Ground             1         
+0               circuit_379  R1                 2         
+1               circuit_379  L1                 1         
+1               circuit_379  C1                 1         
+2               circuit_379  L1                 2         
+2               circuit_379  R0                 1         
+3               circuit_379  R0                 2         
+3               circuit_379  R1                 1         
+3               circuit_379  C1                 2         
+----------------------------------------------------------

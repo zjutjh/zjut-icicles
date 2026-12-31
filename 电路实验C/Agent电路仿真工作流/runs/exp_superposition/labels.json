@@ -1,0 +1,16 @@
+[
+  {"text": "Superposition Theorem (Sec. 3.3, Fig. 3-3-1)", "x": 100, "y": 40, "size": 9, "weight": 700},
+  {"text": "Us1 = 6 V", "x": 140, "y": 375, "size": 7, "weight": 400},
+  {"text": "R1 = 510 ohm", "x": 350, "y": 185, "size": 7, "weight": 400},
+  {"text": "R2 = 1 kohm", "x": 700, "y": 185, "size": 7, "weight": 400},
+  {"text": "R3 = 510 ohm", "x": 640, "y": 395, "size": 7, "weight": 400},
+  {"text": "R4 = 510 ohm", "x": 350, "y": 515, "size": 7, "weight": 400},
+  {"text": "R5 = 330 ohm", "x": 700, "y": 515, "size": 7, "weight": 400},
+  {"text": "Us2 = 12 V", "x": 920, "y": 375, "size": 7, "weight": 400},
+  {"text": "A1", "x": 300, "y": 215, "size": 7, "weight": 400},
+  {"text": "C", "x": 560, "y": 205, "size": 7, "weight": 400},
+  {"text": "A2", "x": 900, "y": 215, "size": 7, "weight": 400},
+  {"text": "D", "x": 560, "y": 545, "size": 7, "weight": 400},
+  {"text": "B2", "x": 900, "y": 500, "size": 7, "weight": 400},
+  {"text": "GND", "x": 160, "y": 665, "size": 7, "weight": 400}
+]

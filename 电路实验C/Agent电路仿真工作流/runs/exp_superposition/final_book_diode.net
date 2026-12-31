@@ -1,0 +1,35 @@
+Netlist Report (From Document: circuit_book_diode)   (Printed Date: 2026_uc15e7411_uc1670810_uc165e5, 17:11:11)
+----------------------------------------------------------
+Net             Sheet        Component          Pin       
+----------------------------------------------------------
+0               circuit_book Ground             1         
+                _diode                                    
+0               circuit_book R4                 2         
+                _diode                                    
+0               circuit_book V1                 2         
+                _diode                                    
+a1              circuit_book R1                 1         
+                _diode                                    
+a1              circuit_book V1                 1         
+                _diode                                    
+a2              circuit_book R2                 2         
+                _diode                                    
+a2              circuit_book V2                 1         
+                _diode                                    
+b2              circuit_book V2                 2         
+                _diode                                    
+b2              circuit_book D1                 K         
+                _diode                                    
+c               circuit_book R1                 2         
+                _diode                                    
+c               circuit_book R3                 1         
+                _diode                                    
+c               circuit_book R2                 1         
+                _diode                                    
+d               circuit_book R3                 2         
+                _diode                                    
+d               circuit_book R4                 1         
+                _diode                                    
+d               circuit_book D1                 A         
+                _diode                                    
+----------------------------------------------------------

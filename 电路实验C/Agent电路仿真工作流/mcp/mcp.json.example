@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "multisim": {
+      "command": "<项目根>\\.runtime\\python32\\python.exe",
+      "args": ["-m", "multisim_mcp.server"],
+      "env": {
+        "MULTISIM_MCP_TOOL_PROFILE": "core",
+        "MULTISIM_MCP_TEMPLATE_DIR": "<项目根>\\.runtime\\component-pack-14.0",
+        "MULTISIM_MCP_EWD": "<项目根>\\.runtime\\node\\node_modules\\electronics-workbench-decoder\\dist\\ewd.js",
+        "MULTISIM_MCP_EWE": "<项目根>\\.runtime\\node\\node_modules\\electronics-workbench-decoder\\dist\\ewe.js",
+        "MULTISIM_MCP_WORKDIR": "<项目根>\\.runtime\\work",
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}
